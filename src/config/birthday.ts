@@ -21,9 +21,9 @@ export const birthday = {
     wishes:
       'Indha pictures la evlo happy ah irukkiyo🫶🏻, adhe maari un life full ahh happy ahh iru💫🦋.indha memories ellame eppovume special ahh irukum💐.wish you many more happy returns of the day🎂🎉. ',
     memories:
-      'Every inside joke, late-night conversation, and tiny moment we shared has stayed with me. You are part of my favourite memories.',
+      'Honestly, namma innum meet pannadhu kooda illa, so personal memories nu solla perusa edhuvum illa. But namma pesuna phone calls, random messages and chinna chinna conversations ellame nice memories dhaan. Hopefully, one day meet panni, innum neraya beautiful memories create pannuvom. Until then, keep smiling and stay happy! ❤️✨',
     secret:
-      "I don't know how to explain this feeling, but whenever I talk to you, I feel happy.Thank you for your time 💗✨",
+      "En feelings-ah epdi explain panrathunu enakku theriyala… but un kooda pesura ovvoru time-um enakku oru happiness kidaikkuthu. Un kooda pesura andha konjam neram kooda enakku special-ah irukku. Enakkaaga un time-ah spend panradhukku romba thanks. 💗✨",
   },
   
   memories:[
