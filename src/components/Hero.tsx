@@ -21,12 +21,10 @@ export default function Hero() {
             A surprise made with love
           </p>
 
-<h1 className="mt-6 font-display text-4xl font-medium text-ink-900 sm:text-5xl lg:text-6xl">
-  {birthday.greeting},
-  <span className="mt-2 block text-rose-600 italic">
-    Priya!
-  </span>
-</h1>
+          <h1 className="mt-6 font-display text-4xl font-medium text-ink-900 sm:text-5xl lg:text-6xl">
+            {birthday.greeting},
+            <span className="mt-2 block text-rose-600 italic">{birthday.friendName} Priya!</span>
+          </h1>
 
           <p className="mx-auto mt-6 max-w-md text-base text-ink-700 sm:text-lg lg:mx-0">
             {birthday.tagline}
