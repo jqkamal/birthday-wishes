@@ -2,7 +2,7 @@ import view from '../images/seri.PNG';
 import bdy from '../images/bdy.PNG';
 import news from '../images/new.PNG';
 export const birthday = {
-  friendName: 'karthika',
+  friendName: 'MY💗',
   age: 26,
   // Month is 1-based (1 = January). Used for the countdown to the next birthday.
   birthdate: { month: 12, day: 13 },
